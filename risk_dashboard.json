@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "total_active_loans": 31,
+    "total_closed_loans_skipped": 10,
+    "total_valid_payments_processed": 77,
+    "total_invalid_payments_rejected": 3,
+    "total_amount_paid": 443650.0,
+    "total_missed_payments": 22,
+    "high_risk_customers_count": 0
+  },
+  "rejection_breakdown": {
+    "missing_loan_master": 1,
+    "invalid_date_format": 1,
+    "non_positive_amount": 1
+  }
+}
