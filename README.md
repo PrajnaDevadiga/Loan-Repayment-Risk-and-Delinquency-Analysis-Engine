@@ -291,8 +291,3 @@ This project enables financial institutions to:
 
 ---
 
-## Author
-
-**Loan Repayment Risk & Delinquency Analysis Engine**
-
-Python-based Financial Analytics & Risk Assessment Project.
